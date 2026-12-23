@@ -9,6 +9,7 @@ A curated list of iPhone and iPad apps for everyday health and wellness — **pe
 - [Period & Cycle Tracking](#period--cycle-tracking)
 - [Sleep, White Noise & Tinnitus](#sleep-white-noise--tinnitus)
 - [Focus & Screen Time](#focus--screen-time)
+- [Apple Health Data Export](#apple-health-data-export)
 - [Notes](#notes)
 - [Contributing](#contributing)
 - [License](#license)
@@ -33,6 +34,10 @@ A curated list of iPhone and iPad apps for everyday health and wellness — **pe
 - [Opal](https://apps.apple.com/app/id1497465230) - Screen-time and focus app; subscription.
 - [one sec](https://apps.apple.com/app/id1532875441) - Adds friction before opening distracting apps; freemium.
 - [LockHour Pro](https://apps.apple.com/app/id6780107485) - App blocker and screen-time tool built on Apple's Screen Time API; works on-device, **pay-once**, no subscription. Honest about Hard Mode limits. · [in-depth guide](https://open.cait518.cc/ios-app-guide/hubs/lockhour.html)
+
+## Apple Health Data Export
+
+- [AI Health Export](https://apps.apple.com/us/app/ai-health-export/id6754156359) - Creates Apple Health CSV files on iPhone and iPad. The basic export is free. Lifetime Export is a one-time $14.99 USD purchase for longer history and more metrics. The optional AI Health Chat subscription is separate.
 
 ## Notes
 
